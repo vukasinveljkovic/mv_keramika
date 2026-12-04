@@ -1,0 +1,375 @@
+body {
+    background-color: #FFFFFF;
+    color: #000000;
+    font-family: 'Open Sans', Arial, sans-serif;
+    padding-top: 70px;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', Impact, sans-serif;
+    text-transform: uppercase;
+}
+
+a {
+    color: #000000;
+}
+
+/* nav */
+.nav-bar {
+    border-bottom: 4px solid #000000;
+}
+
+.nav-bar .nav-link {
+    color: #000000;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    margin-left: 12px;
+    border-bottom: 3px solid transparent;
+}
+
+.nav-bar .nav-link:hover {
+    border-bottom: 3px solid #000000;
+}
+.dugme-crno {
+    background-color: #000000;
+    color: #FFFFFF;
+    border: 3px solid #000000;
+    border-radius: 0;
+    padding: 12px 30px;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.dugme-crno:hover {
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 3px solid #000000;
+}
+.crna-pozadina {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+.logo-slika {
+    height: 45px;
+}
+
+/* hero, gledao se yt tutorial :) */
+.hero-div {
+    padding: 80px 0;
+    background-color: #FFFFFF;
+    background-image:
+        linear-gradient(#d9d9d9 2px, transparent 2px),
+        linear-gradient(90deg, #d9d9d9 2px, transparent 2px);
+    background-size: 80px 80px;
+}
+
+.hero-tekst-div {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border: 4px solid #000000;
+}
+
+.hero-tekst-div h1 {
+    font-size: 3.2rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-tekst-div p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.hero-slika {
+    border: 4px solid #000000;
+    box-shadow: 14px 14px 0 #000000;
+}
+
+
+.trake-div {
+    padding: 30px 0;
+}
+.broj {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.8rem;
+    line-height: 1.1;
+}
+
+.sekcija-div {
+    padding: 70px 15px;
+}
+.siva-pozadina {
+    background-color: #efefef;
+}
+
+.naslov-sekcije {
+    text-align: center;
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+}
+
+
+.naslov-sekcije::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 6px;
+    background-color: #000000;
+    margin: 12px auto 0 auto;
+}
+
+.crna-pozadina .naslov-sekcije::after {
+    background-color: #FFFFFF;
+}
+
+.podnaslov-sekcije {
+    text-align: center;
+    margin: 20px 0 40px 0;
+}
+
+.slika-okvir {
+    border: 4px solid #000000;
+    box-shadow: -12px 12px 0 #000000;
+}
+
+/* Oko ovoga sam posebno ponosan :) */
+.usluga-box {
+    border: 3px solid #000000;
+    padding: 25px;
+    margin-bottom: 30px;
+    background-color: #FFFFFF;
+    height: 100%;
+    box-shadow: 8px 8px 0 #000000;
+    transition: 0.2s;
+}
+
+.usluga-box:hover {
+    transform: translate(4px, 4px);
+    box-shadow: 4px 4px 0 #000000;
+}
+
+.usluga-box h3 {
+    font-size: 1.4rem;
+}
+
+.usluga-cena {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.3rem;
+    border-top: 2px solid #000000;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+.prednost-div {
+    border-left: 8px solid #000000;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.prednost-div h3 {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+
+
+.galerija-slika {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border: 3px solid #000000;
+    transition: 0.3s;
+}
+
+.galerija-slika:hover {
+    transform: scale(1.03);
+}
+
+
+
+.forma-div {
+    background-color: #FFFFFF;
+    border: 4px solid #000000;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 10px 10px 0 #000000;
+}
+
+.form-label {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.form-control, .form-select {
+    border: 2px solid #000000;
+    border-radius: 0;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #000000;
+    box-shadow: 4px 4px 0 #000000;
+}
+
+.form-check-input:checked {
+    background-color: #000000;
+    border-color: #000000;
+}
+
+.rezultat-div {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 30px;
+    min-height: 200px;
+}
+
+.footer-div {
+    background-color: #FFFFFF;
+    border-top: 6px solid #000000;
+    padding: 35px 0;
+}
+
+.footer-div a {
+    font-weight: 600;
+}
+
+.autor-div {
+    border: 4px solid #000000;
+    padding: 30px;
+    box-shadow: 10px 10px 0 #000000;
+}
+
+.autor-slika {
+    max-height: 300px;
+    border: 4px solid #000000;
+}
+.kontakt-box {
+    border-left: 8px solid #FFFFFF;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.kontakt-box h3 {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+.kontakt-box p {
+    margin-bottom: 0;
+}
+
+.beli-link {
+    color: #FFFFFF;
+}
+
+.beli-link:hover {
+    text-decoration: underline;
+}
+
+.mapa-div {
+    border: 4px solid #FFFFFF;
+    line-height: 0;
+}
+
+
+/* Js */
+.zvezda {
+    color: #c00000;
+}
+
+.nevalidno {
+    outline: 2px solid red;
+    outline-offset: 2px;
+}
+
+
+@media (max-width: 991px) {
+    .hero-div {
+        padding: 60px 0;
+    }
+    .hero-tekst-div {
+        margin-bottom: 30px;
+    }
+    .hero-tekst-div h1 {
+        font-size: 2.6rem;
+    }
+    .hero-slika {
+        display: none;
+    }
+    .naslov-sekcije {
+        font-size: 2.1rem;
+    }
+    .broj {
+        font-size: 2.2rem;
+    }
+    .mapa-div {
+        margin-top: 30px;
+    }
+    .mapa-div iframe {
+        height: 350px;
+    }
+    .sekcija-div {
+        padding: 50px 15px;
+    }
+    .slika-okvir {
+        margin-bottom: 30px;
+    }
+    #galerija-div {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 15px;
+    }
+    #galerija-div > div {
+        flex: 0 0 auto;
+        width: 45%;
+    }
+    .galerija-slika {
+        height: 260px;
+    }
+}
+@media (max-width: 768px) {
+    .hero-div {
+        padding: 40px 0;
+    }
+    .hero-tekst-div {
+        margin-bottom: 30px;
+    }
+    .hero-slika {
+        display: none;
+    }
+    .hero-tekst-div h1 {
+        font-size: 2.2rem;
+    }
+    .naslov-sekcije {
+        font-size: 1.8rem;
+    }
+    .broj {
+        font-size: 1.8rem;
+    }
+    .mapa-div {
+        margin-top: 30px;
+    }
+    .mapa-div iframe {
+        height: 300px;
+    }
+    .sekcija-div {
+        padding: 40px 15px;
+    }
+    .slika-okvir {
+        margin-bottom: 30px;
+    }
+    #galerija-div {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 15px;
+    }
+    #galerija-div > div {
+        flex: 0 0 auto;
+        width: 75%;
+    }
+    .galerija-slika {
+        height: 220px;
+    }
+}
